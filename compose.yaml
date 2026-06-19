@@ -1,0 +1,6 @@
+services:
+  git:
+    image: git
+    build:
+      context: .
+      dockerfile: ./Dockerfile

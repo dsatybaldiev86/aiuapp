@@ -1,0 +1,40 @@
+# Claude Code workspace data
+.claude/
+
+# Dependencies
+node_modules/
+**/node_modules/
+vendor/
+**/vendor/
+
+# Environment / secrets
+.env
+**/.env
+*.pem
+*.key
+auth.json
+
+# Nuxt / frontend build output
+.nuxt/
+**/.nuxt/
+.output/
+**/.output/
+.data/
+**/.data/
+dist/
+**/dist/
+.nitro/
+.cache/
+
+# Laravel / backend runtime
+**/storage/logs/*.log
+**/storage/framework/cache/data/*
+**/storage/framework/sessions/*
+**/storage/framework/views/*.php
+**/bootstrap/cache/*.php
+**/public/storage
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
